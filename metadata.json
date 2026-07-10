@@ -1,0 +1,10 @@
+{
+	"id": "mglegdec",
+	"name": "Legendary Deck",
+	"display_name": "Legendary Deck",
+	"author": ["Mason Gray"],
+	"description": "Adds the legendary deck!",
+	"prefix": "mglegdec",
+	"main_file": "main.lua",
+	"version": "1.0.0"
+}
